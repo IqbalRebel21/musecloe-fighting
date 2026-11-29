@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 [![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/IqbalRebel21/musecloe-fighting/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/IqbalRebel21/musecloe-fighting/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
 **PYRE DUEL** is an original two-player arena fighter for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): Bram, the Ember Brawler, meets Sera, the Gale Blade, on the broken ring of a mountain shrine at dusk. Two players share one keyboard and one screen; the first to two rounds takes the duel.
 
