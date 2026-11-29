@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PYRE DUEL — Two-Player Fighting Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage-wrap">
+  <header class="title-bar">
+    <h1>PYRE DUEL</h1>
+    <p class="tagline">Bram, the Ember Brawler, meets Sera, the Gale Blade — two players, one keyboard, one ring.</p>
+  </header>
+  <canvas id="game" width="1280" height="800" aria-label="PYRE DUEL fighting game"></canvas>
+  <footer class="controls">
+    <div class="player-controls">
+      <strong>Player 1 — BRAM</strong>
+      <span>A / D move &nbsp;·&nbsp; W jump &nbsp;·&nbsp; S block &nbsp;·&nbsp; F jab &nbsp;·&nbsp; G kick &nbsp;·&nbsp; H ember throw</span>
+    </div>
+    <div class="player-controls">
+      <strong>Player 2 — SERA</strong>
+      <span>← / → move &nbsp;·&nbsp; ↑ jump &nbsp;·&nbsp; ↓ block &nbsp;·&nbsp; K jab &nbsp;·&nbsp; L kick &nbsp;·&nbsp; ; gale lunge</span>
+    </div>
+    <p class="hint">First to two rounds takes the duel. Fill the meter to unleash a special. M mutes the sound, Enter starts a rematch.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

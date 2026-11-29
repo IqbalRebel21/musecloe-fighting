@@ -1,0 +1,77 @@
+/* PYRE DUEL — the page around the ring. The game itself is canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #140e1e;
+  color: #f5ead9;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.stage-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 16px 28px;
+}
+
+.title-bar {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.title-bar h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 4px;
+  color: #ffb347;
+  text-shadow: 0 2px 0 #8f2f10, 0 4px 14px rgba(232, 99, 44, 0.5);
+}
+
+.tagline {
+  margin: 0;
+  color: #cbb9a8;
+  font-size: 15px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1440;
+  border: 3px solid #4a3a30;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+
+.controls {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 28px;
+}
+
+.player-controls strong {
+  display: block;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+.player-controls:first-child strong { color: #ffb347; }
+.player-controls:last-child strong { color: #8ef0dd; }
+
+.player-controls span {
+  color: #d8c8b8;
+  font-size: 14px;
+}
+
+.hint {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+  color: #9a8a7c;
+  font-size: 13px;
+}
